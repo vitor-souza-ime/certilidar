@@ -33,7 +33,7 @@ The diagram describes **Exact**. Its first batch contains at most 12 rays and la
 Let $U$ be the command computed from the observed rays and $L$ the lowest possible command contribution from any unread direction. The full-scan command $u_*$ satisfies
 
 $$
-0 \\le U-u_* \\le \\max(0,U-L).
+0 \le U-u_* \le \max(0,U-L).
 $$
 
 A zero gap certifies equality for this controller on a fixed, synchronous scan. When all rays have been read, the gap is zero by definition. **Bounded60** can exhaust its budget with a positive residual above tolerance. The code records that residual.
@@ -151,7 +151,7 @@ On Windows, run `Get-FileHash -Algorithm SHA256 -Path .\results.part*.rar`. The 
 | [06_PAPER.bat](06_PAPER.bat) | `paper` | Run the main benchmark | 14,400 |
 | [07_ABLATION.bat](07_ABLATION.bat) | `ablation` | Evaluate alternative selection rules | 14,400 |
 
-For a short custom run with a separate output directory.
+Use a separate output directory for a short custom run.
 
 ```bash
 python3.11 local.py pilot --seeds 1 --horizon 200 --output results/quick
